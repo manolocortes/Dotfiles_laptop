@@ -1,0 +1,355 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Delete">
+      <i c="10" l="1776749498076" />
+    </e>
+    <e n="$Paste">
+      <i c="10" l="1775437152412" />
+    </e>
+    <e n="$Redo">
+      <i c="3" l="1775046184034" />
+    </e>
+    <e n="$SelectAll">
+      <i c="13" l="1776746438973" />
+    </e>
+    <e n="$Undo">
+      <i c="83" l="1775437114884" />
+    </e>
+    <e n="ActivateBookmarksToolWindow">
+      <i c="1" l="1775039134726" />
+    </e>
+    <e n="ActivateFindToolWindow">
+      <i c="1" l="1775039134946" />
+    </e>
+    <e n="ActivateTerminalToolWindow">
+      <i c="2" l="1774434755330" />
+    </e>
+    <e n="AutoIndentLines">
+      <i c="3" l="1774762709536" />
+    </e>
+    <e n="BraceOrQuoteOut">
+      <i c="1" l="1774761612196" />
+    </e>
+    <e n="CWMHostShowPopupAction">
+      <i c="1" l="1774434650776" />
+    </e>
+    <e n="ChangeKeymap">
+      <i c="1" l="1774687894906" />
+    </e>
+    <e n="ChangeLaf">
+      <i c="2" l="1775788770567" />
+    </e>
+    <e n="CloseProject">
+      <i c="1" l="1774484072525" />
+    </e>
+    <e n="CommentByLineComment">
+      <i c="1" l="1775046628320" />
+    </e>
+    <e n="CopyContentRootPath">
+      <i c="2" l="1775039766876" />
+    </e>
+    <e n="CopyReferencePopupGroup">
+      <i c="2" l="1775039745175" />
+    </e>
+    <e n="CreateDesktopEntry">
+      <i c="1" l="1774402092446" />
+    </e>
+    <e n="CreateLauncherScript">
+      <i c="1" l="1775782060619" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="512" l="1776757630540" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="7" l="1775437061455" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="30" l="1775048304888" />
+    </e>
+    <e n="EditorCopy">
+      <i c="21" l="1776757417839" />
+    </e>
+    <e n="EditorDecreaseFontSize">
+      <i c="3" l="1774756967508" />
+    </e>
+    <e n="EditorDelete">
+      <i c="13" l="1775436404227" />
+    </e>
+    <e n="EditorDeleteToWordEnd">
+      <i c="19" l="1775437064681" />
+    </e>
+    <e n="EditorDeleteToWordStart">
+      <i c="91" l="1776749527324" />
+    </e>
+    <e n="EditorDown">
+      <i c="26" l="1775436989019" />
+    </e>
+    <e n="EditorEnter">
+      <i c="196" l="1776749505667" />
+    </e>
+    <e n="EditorEscape">
+      <i c="29" l="1775437130731" />
+    </e>
+    <e n="EditorIncreaseFontSize">
+      <i c="28" l="1774761917695" />
+    </e>
+    <e n="EditorIndentSelection">
+      <i c="2" l="1775039418865" />
+    </e>
+    <e n="EditorLeft">
+      <i c="58" l="1776746441834" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="5" l="1774713567732" />
+    </e>
+    <e n="EditorNextWord">
+      <i c="13" l="1775048805113" />
+    </e>
+    <e n="EditorPaste">
+      <i c="51" l="1776746447896" />
+    </e>
+    <e n="EditorPasteFromX11">
+      <i c="1" l="1775047120752" />
+    </e>
+    <e n="EditorPreviousWord">
+      <i c="22" l="1775048804725" />
+    </e>
+    <e n="EditorPreviousWordWithSelection">
+      <i c="3" l="1775047210093" />
+    </e>
+    <e n="EditorRight">
+      <i c="26" l="1776757628265" />
+    </e>
+    <e n="EditorStartNewLine">
+      <i c="1" l="1775047952605" />
+    </e>
+    <e n="EditorTab">
+      <i c="12" l="1775048259788" />
+    </e>
+    <e n="EditorUnindentSelection">
+      <i c="5" l="1775436212205" />
+    </e>
+    <e n="EditorUp">
+      <i c="14" l="1775436988586" />
+    </e>
+    <e n="Find">
+      <i c="16" l="1776757467942" />
+    </e>
+    <e n="Generate">
+      <i c="4" l="1775436910289" />
+    </e>
+    <e n="HideActiveWindow">
+      <i c="1" l="1774434744313" />
+    </e>
+    <e n="ImportProject">
+      <i c="5" l="1775036294365" />
+    </e>
+    <e n="InsertInlineCompletionAction">
+      <i c="57" l="1775048831818" />
+    </e>
+    <e n="InsertInlineCompletionWordAction">
+      <i c="1" l="1775047964811" />
+    </e>
+    <e n="Maven.Reimport">
+      <i c="1" l="1775436073404" />
+    </e>
+    <e n="Maven.RunBuild">
+      <i c="1" l="1775037701227" />
+    </e>
+    <e n="Maven.SyncAllSplitAction">
+      <i c="5" l="1775436072357" />
+    </e>
+    <e n="Maven.UpdateFolders">
+      <i c="1" l="1775436066534" />
+    </e>
+    <e n="MoreRunToolbarActions">
+      <i c="5" l="1775781949163" />
+    </e>
+    <e n="MoveEditorToOppositeTabGroup">
+      <i c="3" l="1774756342192" />
+    </e>
+    <e n="NewClass">
+      <i c="8" l="1775436923252" />
+    </e>
+    <e n="NewElement">
+      <i c="8" l="1775436922096" />
+    </e>
+    <e n="NewFile">
+      <i c="3" l="1776746128508" />
+    </e>
+    <e n="NewFxmlFile">
+      <i c="1" l="1775047133941" />
+    </e>
+    <e n="NewProject">
+      <i c="10" l="1775036547128" />
+    </e>
+    <e n="OpenFile">
+      <i c="13" l="1776735145430" />
+    </e>
+    <e n="OpenInSceneBuilder">
+      <i c="24" l="1776757640258" />
+    </e>
+    <e n="QuickPreview">
+      <i c="1" l="1774756134172" />
+    </e>
+    <e n="RenameElement">
+      <i c="14" l="1776746139437" />
+    </e>
+    <e n="Run">
+      <i c="71" l="1776757723282" />
+    </e>
+    <e n="RunAnything">
+      <i c="2" l="1775033407636" />
+    </e>
+    <e n="SaveAll">
+      <i c="5" l="1774756004636" />
+    </e>
+    <e n="SaveDocument">
+      <i c="39" l="1776757635409" />
+    </e>
+    <e n="ScrollPane-unitScrollDown">
+      <i c="5" l="1776746446062" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="2" l="1776757524580" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="21" l="1775788768243" />
+    </e>
+    <e n="ShowPopupMenu">
+      <i c="1" l="1775522587185" />
+    </e>
+    <e n="ShowProjectStructureSettings">
+      <i c="3" l="1775037021799" />
+    </e>
+    <e n="ShowSettings">
+      <i c="6" l="1775781867034" />
+    </e>
+    <e n="Switcher">
+      <i c="54" l="1774963580630" />
+    </e>
+    <e n="TextEditorWithPreview.Layout.PreviewOnly">
+      <i c="12" l="1775437084109" />
+    </e>
+    <e n="Tree-selectNextExtendSelection">
+      <i c="2" l="1774952938840" />
+    </e>
+    <e n="TrialStateWidget">
+      <i c="1" l="1774434654193" />
+    </e>
+    <e n="VimPluginToggle">
+      <i c="3" l="1776732422394" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="2" l="1774953518800" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1775782695872" />
+    </e>
+    <e n="WelcomeScreen.Plugins">
+      <i c="5" l="1775788759423" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.impl.DaemonTooltipWithActionRenderer$addActionsRow$2">
+      <i c="1" l="1775039430238" />
+    </e>
+    <e n="com.intellij.execution.actions.EditRunConfigAndRunCurrentFileExecutorAction">
+      <i c="1" l="1775037528941" />
+    </e>
+    <e n="com.intellij.find.SearchReplaceComponent$CloseAction">
+      <i c="4" l="1776757478902" />
+    </e>
+    <e n="com.intellij.find.SearchTextArea$ClearAction">
+      <i c="3" l="1775047024116" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.NextOccurrenceAction">
+      <i c="34" l="1776757478016" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.SwitchToFind">
+      <i c="1" l="1775047015077" />
+    </e>
+    <e n="com.intellij.ide.ReopenProjectAction">
+      <i c="3" l="1776746715456" />
+    </e>
+    <e n="com.intellij.ide.actions.QuickChangeLookAndFeel$LafChangeAction">
+      <i c="1" l="1775788777325" />
+    </e>
+    <e n="com.intellij.ide.plugins.PluginManagerMain$3">
+      <i c="1" l="1775788702571" />
+    </e>
+    <e n="com.intellij.ide.startup.importSettings.chooser.productChooser.ExpChooserAction">
+      <i c="1" l="1774401834082" />
+    </e>
+    <e n="com.intellij.ide.startup.importSettings.chooser.productChooser.OtherOptions">
+      <i c="1" l="1774401830285" />
+    </e>
+    <e n="com.intellij.ml.inline.completion.impl.MLCompletionNotifications$action$1">
+      <i c="1" l="1774434807053" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="3" l="1775033290687" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="506" l="1775437997554" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.EmptyAction">
+      <i c="28" l="1774963581830" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.impl.MoreActionGroup">
+      <i c="1" l="1775436359829" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="8" l="1776744894800" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="1" l="1774762351223" />
+    </e>
+    <e n="com.intellij.openapi.roots.ui.configuration.libraryEditor.CreateNewLibraryAction">
+      <i c="2" l="1775036060374" />
+    </e>
+    <e n="com.intellij.openapi.ui.DialogWrapper$5">
+      <i c="1" l="1774763161707" />
+    </e>
+    <e n="com.intellij.openapi.ui.MasterDetailsComponent$MyActionGroupWrapper">
+      <i c="2" l="1775036059358" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$2">
+      <i c="2" l="1775036458719" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$3">
+      <i c="2" l="1775788668209" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="13" l="1775436052374" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="41" l="1776746711422" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
+      <i c="1" l="1774402083779" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="1" l="1774434752286" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="3" l="1774713558758" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="6" l="1776745627786" />
+    </e>
+    <e n="com.intellij.ui.components.BasicOptionButtonUI$ActionDelegate">
+      <i c="2" l="1775036508148" />
+    </e>
+    <e n="com.intellij.ui.dsl.builder.components.SegmentedButtonAction">
+      <i c="2" l="1774484100529" />
+    </e>
+    <e n="com.intellij.xdebugger.impl.breakpoints.RemoveBreakpointGutterIconAction">
+      <i c="1" l="1774484194835" />
+    </e>
+    <e n="com.maddyhome.idea.vim.group.NotificationService$OpenIdeaVimRcAction">
+      <i c="1" l="1774713966920" />
+    </e>
+    <e n="com.maddyhome.idea.vim.ui.ShortcutConflictsSettings">
+      <i c="2" l="1774714038284" />
+    </e>
+  </component>
+</application>

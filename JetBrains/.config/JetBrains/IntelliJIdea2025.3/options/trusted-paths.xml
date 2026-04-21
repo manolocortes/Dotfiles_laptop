@@ -1,0 +1,22 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/beachfront-dtr-and-payroll" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/GUI" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/JAVAFX_TEST" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/demo" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/payroll-app" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/payroll-app (2)" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/test_GUI" value="true" />
+        <entry key="$USER_HOME$/Documents/NOLO/JAVA/training" value="true" />
+      </map>
+    </option>
+  </component>
+</application>

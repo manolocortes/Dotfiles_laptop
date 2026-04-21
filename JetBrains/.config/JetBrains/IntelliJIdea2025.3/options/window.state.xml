@@ -1,0 +1,33 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.1920.1080" width="1838" height="288" />
+    <size key="GridCell.Tab.0.center.0.0.1920.1080" width="1838" height="288" />
+    <size key="GridCell.Tab.0.right.0.0.1920.1080" width="1838" height="288" />
+    <size key="GridCell.Tab.0.bottom.0.0.1920.1080" width="1838" height="288" />
+    <size key="GridCell.Tab.0.left.0.0.3072.1728@192dpi" width="2904" height="464" />
+    <size key="GridCell.Tab.0.center.0.0.3072.1728@192dpi" width="2904" height="464" />
+    <size key="GridCell.Tab.0.right.0.0.3072.1728@192dpi" width="2904" height="464" />
+    <size key="GridCell.Tab.0.bottom.0.0.3072.1728@192dpi" width="2904" height="464" />
+  </component>
+  <component name="WindowManager">
+    <frame x="260" y="56" width="1400" height="1000" extendedState="6" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="445" y="210" key="FileChooserDialogImpl" timestamp="1775782701323">
+      <screen x="0" y="32" width="1536" height="832" />
+    </state>
+    <state x="445" y="210" key="FileChooserDialogImpl/0.32.1536.832" timestamp="1775782701323" />
+    <state width="651" height="140" key="ShowUsagesActions.dimensionServiceKey" timestamp="1776745738587">
+      <screen x="0" y="32" width="1920" height="1048" />
+    </state>
+    <state width="635" height="140" key="ShowUsagesActions.dimensionServiceKey/0.32.1536.832" timestamp="1775049084823" />
+    <state width="651" height="140" key="ShowUsagesActions.dimensionServiceKey/0.32.1920.1048" timestamp="1776745738587" />
+    <state width="417" height="140" key="ShowUsagesActions.dimensionServiceKey/0.45.1920.1035" timestamp="1774757385627" />
+    <state x="767" y="446" width="1527" height="823" key="WELCOME_SCREEN" timestamp="1775782691175">
+      <screen x="0" y="32" width="1536" height="832" />
+    </state>
+    <state x="960" y="562" width="1908" height="1023" key="WELCOME_SCREEN/0.0.1920.1080" timestamp="1774484075227" />
+    <state x="767" y="446" width="1527" height="823" key="WELCOME_SCREEN/0.32.1536.832" timestamp="1775782691175" />
+    <state x="960" y="562" width="1908" height="1023" key="WELCOME_SCREEN/0.45.1920.1035" timestamp="1774953497370" />
+  </component>
+</application>

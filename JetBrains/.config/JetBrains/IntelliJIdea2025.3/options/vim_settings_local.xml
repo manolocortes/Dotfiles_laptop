@@ -1,0 +1,327 @@
+<application>
+  <component name="VimHistorySettings">
+    <history>
+      <history-cmd>
+        <entry encoding="base64">dw==</entry>
+      </history-cmd>
+    </history>
+  </component>
+  <component name="VimJumpsSettings">
+    <project id="training-52ce2ead">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/training/src/Main.java" protocol="file" />
+      <jump line="9" column="6" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="34" column="17" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="30" column="30" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="35" column="0" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="37" column="0" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+      <jump line="33" column="37" filename="$USER_HOME$/.ideavimrc" protocol="file" />
+    </project>
+    <project id="OOP_Practice-eb92a69d">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="2" column="25" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="2" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="1" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="12" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Inventory.java" protocol="file" />
+      <jump line="12" column="11" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="14" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="3" column="26" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Inventory.java" protocol="file" />
+      <jump line="13" column="25" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Inventory.java" protocol="file" />
+      <jump line="10" column="37" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="3" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="8" column="31" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="5" column="50" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="3" column="55" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Fruit.java" protocol="file" />
+      <jump line="14" column="19" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="4" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Inventory.java" protocol="file" />
+      <jump line="13" column="28" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="12" column="25" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Fruit.java" protocol="file" />
+      <jump line="9" column="32" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+      <jump line="7" column="25" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="19" column="95" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="21" column="35" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="13" column="3" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="0" column="27" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Item.java" protocol="file" />
+      <jump line="17" column="1" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="14" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Fruit.java" protocol="file" />
+      <jump line="10" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Fruit.java" protocol="file" />
+      <jump line="15" column="31" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Inventory.java" protocol="file" />
+      <jump line="13" column="45" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Fruit.java" protocol="file" />
+      <jump line="20" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="18" column="113" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Weapon.java" protocol="file" />
+      <jump line="4" column="55" filename="$USER_HOME$/Documents/NOLO/JAVA/OOP_Practice/src/Main.java" protocol="file" />
+    </project>
+    <project id="GUI-ec815768">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/src/main/java/com/example/gui/Launcher.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/src/main/java/com/example/gui/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/pom.xml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/src/main/resources/com/example/gui/hello-view.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/src/main/java/com/example/gui/HelloController.java" protocol="file" />
+      <jump line="6" column="9" filename="$USER_HOME$/Documents/NOLO/JAVA/GUI/src/main/java/com/example/gui/Launcher.java" protocol="file" />
+    </project>
+    <project id="test_GUI-c26815c1">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/resources/com/example/test_gui/hello-view.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloController.java" protocol="file" />
+      <jump line="2" column="7" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloController.java" protocol="file" />
+      <jump line="5" column="11" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloController.java" protocol="file" />
+      <jump line="4" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloController.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/Launcher.java" protocol="file" />
+      <jump line="2" column="7" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="12" column="21" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="18" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/pom.xml" protocol="file" />
+      <jump line="6" column="23" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/pom.xml" protocol="file" />
+      <jump line="15" column="27" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="7" column="26" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="11" column="32" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="14" column="32" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="9" column="28" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/HelloApplication.java" protocol="file" />
+      <jump line="5" column="42" filename="$USER_HOME$/Documents/NOLO/JAVA/test_GUI/src/main/java/com/example/test_gui/Launcher.java" protocol="file" />
+    </project>
+    <project id="javaFx_Practice-449d4173">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/java/com/example/numberguesser/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/java/com/example/numberguesser/Launcher.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/pom.xml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/java/com/example/numberguesser/HelloController.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/resources/com/example/numberguesser/hello-view.fxml" protocol="file" />
+      <jump line="16" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/resources/com/example/numberguesser/hello-view.fxml" protocol="file" />
+      <jump line="9" column="13" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/java/com/example/numberguesser/HelloApplication.java" protocol="file" />
+      <jump line="5" column="13" filename="$USER_HOME$/Documents/NOLO/JAVA/javaFx_Practice/src/main/java/com/example/numberguesser/HelloController.java" protocol="file" />
+    </project>
+    <project id="JavaFx_practice-5559533">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Launcher.java" protocol="file" />
+      <jump line="5" column="42" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Launcher.java" protocol="file" />
+      <jump line="6" column="42" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Launcher.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloApplication.java" protocol="file" />
+      <jump line="2" column="7" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloApplication.java" protocol="file" />
+      <jump line="12" column="29" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloApplication.java" protocol="file" />
+      <jump line="18" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloApplication.java" protocol="file" />
+      <jump line="17" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/pom.xml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/HelloController.java" protocol="file" />
+      <jump line="8" column="49" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="16" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Application.java" protocol="file" />
+      <jump line="10" column="52" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Application.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="11" column="7" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="9" column="8" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="13" column="29" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="7" column="27" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="16" column="35" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="14" column="31" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="12" column="12" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/resources/com/example/javafx_practice/hello-view.fxml" protocol="file" />
+      <jump line="20" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="24" column="35" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="17" column="9" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="18" column="41" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="19" column="48" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="11" column="29" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Application.java" protocol="file" />
+      <jump line="10" column="33" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="16" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="31" column="12" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="33" column="54" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="15" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="14" column="27" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="14" column="30" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Application.java" protocol="file" />
+      <jump line="13" column="4" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+      <jump line="4" column="71" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Launcher.java" protocol="file" />
+      <jump line="7" column="0" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Launcher.java" protocol="file" />
+      <jump line="13" column="33" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Application.java" protocol="file" />
+      <jump line="26" column="53" filename="$USER_HOME$/Documents/NOLO/JAVA/JavaFx_practice/src/main/java/com/example/javafx_practice/Controller.java" protocol="file" />
+    </project>
+    <project id="GUI_DEMO-bdfd3091">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/pom.xml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/hello-view.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/HelloController.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/HelloApplication.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="9" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="5" column="42" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Application.java" protocol="file" />
+      <jump line="11" column="81" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Application.java" protocol="file" />
+      <jump line="6" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="2" column="22" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="12" column="13" filename="/usr/lib/jvm/default!/java.base/java/lang/ClassNotFoundException.class" protocol="jrt" />
+      <jump line="12" column="60" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Application.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Controller.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="11" column="9" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="2" column="8" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="6" column="40" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="13" column="10" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="12" column="8" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/main-view.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/module-info.java" protocol="file" />
+      <jump line="6" column="19" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/DbManager.java" protocol="file" />
+      <jump line="34" column="8" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/DbManager.java" protocol="file" />
+      <jump line="37" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/DbManager.java" protocol="file" />
+      <jump line="23" column="29" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/DbManager.java" protocol="file" />
+      <jump line="1" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="4" column="66" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="7" column="0" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" protocol="file" />
+      <jump line="12" column="109" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/projects-view.fxml" protocol="file" />
+      <jump line="13" column="29" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/MainController.java" protocol="file" />
+      <jump line="96" column="8" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/pom.xml" protocol="file" />
+      <jump line="8" column="1" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/ProjectsController.java" protocol="file" />
+      <jump line="23" column="8" filename="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/MainController.java" protocol="file" />
+    </project>
+    <project id="EmployeeManagementSystem-efacfafa">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/README.md" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocument.fxml" protocol="file" />
+      <jump line="3" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocument.fxml" protocol="file" />
+      <jump line="2" column="56" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocument.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/EmployeeManagementSystem.java" protocol="file" />
+      <jump line="7" column="7" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/EmployeeManagementSystem.java" protocol="file" />
+      <jump line="10" column="9" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/EmployeeManagementSystem.java" protocol="file" />
+      <jump line="16" column="1" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/EmployeeManagementSystem.java" protocol="file" />
+      <jump line="4" column="36" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocument.fxml" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocumentController.java" protocol="file" />
+      <jump line="7" column="7" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocumentController.java" protocol="file" />
+      <jump line="21" column="8" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocumentController.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/database.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/employeeData.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build.xml" protocol="file" />
+      <jump line="26" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/FXMLDocumentController.class" protocol="file" />
+      <jump line="14" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/EmployeeManagementSystem.class" protocol="file" />
+      <jump line="9" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/employeeData.class" protocol="file" />
+      <jump line="10" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/database.class" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/dashboardController.java" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/dashboardDesign.css" protocol="file" />
+      <jump line="47" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/dashboardController.class" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/FXMLDocument.fxml" protocol="file" />
+      <jump line="7" column="13" filename="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/getData.class" protocol="file" />
+    </project>
+  </component>
+  <component name="VimMarksSettings">
+    <globalmarks />
+    <localmarks>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/EmployeeManagementSystem.java" timestamp="1775804718080">
+        <mark key="&quot;" line="16" column="1" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/README.md" timestamp="1775804717900">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocument.fxml" timestamp="1775804717964">
+        <mark key="&quot;" line="4" column="36" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/employeeData.java" timestamp="1775804718110">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Application.java" timestamp="1775782407587">
+        <mark key="&quot;" line="11" column="29" />
+        <mark key="[" line="12" column="57" />
+        <mark key="]" line="12" column="61" />
+        <mark key="." line="12" column="60" />
+        <mark key="^" line="12" column="61" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/FXMLDocumentController.class" timestamp="1775804718031">
+        <mark key="&quot;" line="26" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/employeeData.class" timestamp="1775804718048">
+        <mark key="&quot;" line="9" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/dashboardController.class" timestamp="1775804717989">
+        <mark key="&quot;" line="47" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/dashboardDesign.css" timestamp="1775804718072">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/WorkersController.java" timestamp="1775782407593">
+        <mark key="&quot;" line="8" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/EmployeeManagementSystem.class" timestamp="1775804718040">
+        <mark key="&quot;" line="14" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/FXMLDocumentController.java" timestamp="1775804718092">
+        <mark key="&quot;" line="21" column="8" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/FXMLDocument.fxml" timestamp="1775804718012">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/dashboardController.java" timestamp="1775804718062">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/java/com/beachfront/gui_demo/Launcher.java" timestamp="1775782407607">
+        <mark key="&quot;" line="7" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/getData.class" timestamp="1775804718023">
+        <mark key="&quot;" line="7" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO/src/main/resources/com/beachfront/gui_demo/style.css" timestamp="1775782407600">
+        <mark key="&quot;" line="4" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build/classes/employeemanagementsystem/database.class" timestamp="1775804718055">
+        <mark key="&quot;" line="10" column="13" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/build.xml" timestamp="1775804717975">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/NOLO/EmployeeManagementSystem/employeeManagementSystem/src/employeemanagementsystem/database.java" timestamp="1775804718100">
+        <mark key="&quot;" line="0" column="0" />
+      </file>
+    </localmarks>
+  </component>
+  <component name="VimRegisterSettings">
+    <registers>
+      <register name="&quot;" type="CHARACTER_WISE">
+        <text encoding="base64">bm90ZXM=</text>
+      </register>
+      <register name="d" type="CHARACTER_WISE">
+        <text encoding="base64">d2R3aUwgamtqMA==</text>
+      </register>
+      <register name="-" type="CHARACTER_WISE">
+        <text encoding="base64">bm90ZXM=</text>
+      </register>
+      <register name="." type="CHARACTER_WISE">
+        <text encoding="base64">YmVhY2hmcm9udA==</text>
+      </register>
+      <register name="0" type="CHARACTER_WISE">
+        <text encoding="base64">IAogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBkaXNwbGF5SW5mbygpewogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiRnJ1aXQ6ICIgKyBnZXROYW1lKCkgKyAiLCBRdWF0aXR5OiAiICsgZ2V0UXVhbnRpdHkoKSArICIsIFR5cGU6ICIgKyBnZXRUeXBlKCkpOwogICAgfQ==</text>
+      </register>
+      <register name="1" type="LINE_WISE">
+        <text encoding="base64">Cg==</text>
+      </register>
+      <register name="q" type="CHARACTER_WISE">
+        <text encoding="base64">d2RkdWR3aUggamtqMA==</text>
+      </register>
+      <register name="2" type="LINE_WISE">
+        <text encoding="base64">ICAgICAgICAK</text>
+      </register>
+      <register name="3" type="CHARACTER_WISE">
+        <text encoding="base64">PGRlcGVuZGVuY3k+CiAgICAgICAgICAgIDxncm91cElkPmNvbS5nbHVvbmhxPC9ncm91cElkPgogICAgICAgICAgICA8YXJ0aWZhY3RJZD5jaGFybS1nbGlzdGVuPC9hcnRpZmFjdElkPgogICAgICAgICAgICA8dmVyc2lvbj42LjIuMjwvdmVyc2lvbj4gPCEtLSBVc2UgbGF0ZXN0IHZlcnNpb24gLS0+CiAgICAgICAgPC9kZXBlbmRlbmN5Pg==</text>
+      </register>
+      <register name="4" type="LINE_WISE">
+        <text encoding="base64">Cg==</text>
+      </register>
+      <register name="5" type="LINE_WISE">
+        <text encoding="base64">ICAgICAgICAK</text>
+      </register>
+      <register name="6" type="LINE_WISE">
+        <text encoding="base64">ICAgIC8vaW50IHJhbmRvbUludFJhbmdlID0gcmFuZG9tLm5leHRJbnQobWF4IC0gbWluICsgMSkgKyBtaW47CiAgICBARlhNTAo=</text>
+      </register>
+      <register name="7" type="LINE_WISE">
+        <text encoding="base64">ICAgIGludCByYW5kb21JbnRSYW5nZSA9IDc7Cg==</text>
+      </register>
+      <register name="8" type="LINE_WISE">
+        <text encoding="base64">ICAgIFN5c3RlbS5vdXQucHJpbnRsbihyYW5kb21JbnRSYW5nZSk7Cg==</text>
+      </register>
+      <register name="9" type="LINE_WISE">
+        <text encoding="base64">ICAgIDxCdXR0b24gdGV4dD0iSGVsbG8hIiBvbkFjdGlvbj0iI29uSGVsbG9CdXR0b25DbGljayIvPgo=</text>
+      </register>
+      <register name=":" type="CHARACTER_WISE">
+        <text encoding="base64">dw==</text>
+      </register>
+    </registers>
+  </component>
+  <component name="VimSearchSettings">
+    <search>
+      <last-offset encoding="base64" />
+      <last-dir encoding="base64">MQ==</last-dir>
+      <show-last encoding="base64">ZmFsc2U=</show-last>
+    </search>
+  </component>
+  <component name="VimVariables">
+    <vim-variables />
+  </component>
+</application>

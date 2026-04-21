@@ -1,0 +1,110 @@
+<application>
+  <component name="FileEditorProviderManager">{
+  &quot;selectedProviders&quot;: {
+    &quot;text-editor,JavaFX-Scene-Builder&quot;: &quot;text-editor&quot;
+  }
+}</component>
+  <component name="JavaFxSettings">
+    <option name="pathToSceneBuilder" value="/opt/scenebuilder/bin/SceneBuilder" />
+    <option name="myPathToSceneBuilder" value="/opt/scenebuilder/bin/SceneBuilder" />
+  </component>
+  <component name="JdkInstallerHistory">
+    <option name="installedItems">
+      <installed-jdk>
+        <option name="fullText" value="Oracle OpenJDK 26" />
+        <option name="installDir" value="$USER_HOME$/.jdks/openjdk-26" />
+        <option name="sha256" value="83c78367f8c81257beef72aca4bbbf8e6dac8ca2b3a4546a85879a09e6e4e128" />
+        <option name="url" value="https://download.java.net/java/GA/jdk26/c3cc523845074aa0af4f5e1e1ed4151d/35/GPL/openjdk-26_linux-x64_bin.tar.gz" />
+        <option name="versionText" value="26" />
+      </installed-jdk>
+    </option>
+  </component>
+  <component name="LangManager">
+    <option name="languageName" value="JAVA" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="15.0" />
+    <option name="presentationModeIdeScale" value="1.75" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "FindSplitterProportion": "0.26022568",
+    "InstalledPluginsSearchHistory": "shell s\nshell\ncss\ncs\nc",
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "6",
+    "LAST_EXTRACTOR_SCRIPTS_CLEANUP_VERSION/data/aggregators": "IU-253.32098.37",
+    "MarketplacePluginsSearchHistory": "javafx\njava\ngluon\ngluo\n/tag:Theme",
+    "NewProjectWizard.generateOnboardingTips": "true",
+    "NewProjectWizard.groupIdState": "com.beachfront",
+    "PluginConfigurable.selectionTab": "1",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.migration.2025.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "SettingsSearchHistory": "shell script\njava",
+    "ask.about.ctrl.y.shortcut.v2": "true",
+    "build.toolwindow.Build Output.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.run.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "com.intellij.ide.projectWizard.generators.JavaNewProjectWizard$Step.selectedStep": "IntelliJ",
+    "create.project.preferred.importer": "Maven",
+    "decompiler.legal.notice.accepted": "true",
+    "defaultJdkConfigured": "true",
+    "enter_selection_count": "1",
+    "evlsprt3.253": "3",
+    "experimental.ui.first.switch": "true",
+    "experimental.ui.on.first.startup": "true",
+    "experimental.ui.used.version": "253.32098.37",
+    "fileTypeChangedCounter": "54",
+    "fontSizeToResetConsole": "13.0",
+    "fontSizeToResetEditor": "13.0",
+    "got.it.tooltip.Plugins Auto-Update": "1",
+    "got.it.tooltip.database.cloud.explorer.promo": "1",
+    "got.it.tooltip.settings.sync.in.settings": "1",
+    "ide.islands.ab3": "true",
+    "input.method.disabler.muted": "true",
+    "installed.kotlin.plugin.version": "253.32098.37-IJ",
+    "jdk.selected.JAVA_MODULE": "21",
+    "last.imported.location": "/home/manolocortes/Documents/NOLO/BEACHFRONT PAYROLL/beachfront-dtr-and-payroll",
+    "last_opened_file_path": "/home/manolocortes/Documents/NOLO/EmployeeManagementSystem",
+    "llm.installer.last.toolwindow.state": "LLM_INSTALLER",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "onboarding.generation.number": "2",
+    "previousColorScheme": "_@user_Catppuccin Mocha",
+    "project.wizard.group": "javafx",
+    "registry.to.advanced.settings.migration.build": "IU-253.32098.37",
+    "tab_selection_count": "4",
+    "terminal.gen.one.option.visible": "false",
+    "terminal.is.new.user": "true",
+    "trial.state.last.availability.check": "1775014455605",
+    "trial.state.last.availability.state": "false",
+    "trial.state.last.state": "FREE",
+    "ts.lib.d.ts.version": "5.9.3"
+  },
+  "keyToStringList": {
+    "file.chooser.recent.files": [
+      "/home/manolocortes/Documents/NOLO/JAVA/payroll-app",
+      "/home/manolocortes/Documents/NOLO/BEACHFRONT PAYROLL/GUI_DEMO",
+      "/home/manolocortes/Documents/NOLO/EmployeeManagementSystem",
+      "/home/manolocortes/Documents/NOLO/JAVA/OOP_Practice",
+      "/home/manolocortes/Documents/NOLO/JAVA/JavaFx_practice",
+      "/home/manolocortes/Documents/NOLO/BEACHFRONT PAYROLL/beachfront-dtr-and-payroll",
+      "/home/manolocortes/Documents/NOLO/JAVA/JAVAFX_TEST",
+      "/home/manolocortes/Documents/NOLO/JAVA/build.gradle",
+      "/home/manolocortes/Documents/NOLO/BEACHFRONT PAYROLL",
+      "/opt/scenebuilder/bin/SceneBuilder",
+      "/home/manolocortes/Documents/NOLO/JAVA"
+    ],
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.intellij.profiler.ultimate.hprof.impl.HprofFileTypeDetector",
+      "com.intellij.database.vfs.DbStorageFileType$Detector",
+      "com.intellij.docker.dockerFile.DockerFileTypeDetector",
+      "com.intellij.javascript.debugger.sourcemap.SourceMapFileType$MyFileTypeDetector",
+      "com.jetbrains.nodejs.util.NodeFileTypeDetector$JavaScriptFileTypeDetector",
+      "com.jetbrains.nodejs.util.NodeFileTypeDetector$TypeScriptFileTypeDetector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ]
+  }
+}]]></component>
+</application>

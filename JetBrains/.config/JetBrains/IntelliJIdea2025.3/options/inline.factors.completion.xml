@@ -1,0 +1,174 @@
+<application>
+  <component name="AcceptanceRateFactors">
+    <option name="lastSelectionTime" value="1775048831823" />
+    <option name="lastShowUpTime" value="1775437130737" />
+    <selectionCounts>
+      <entry key="1" value="5.4198028671720815" />
+      <entry key="24" value="17.42378316525336" />
+      <entry key="168" value="45.33186281638448" />
+    </selectionCounts>
+    <showUpCounts>
+      <entry key="1" value="1.0" />
+      <entry key="24" value="2.802767474328297" />
+      <entry key="168" value="69.58516868860892" />
+    </showUpCounts>
+  </component>
+  <component name="CompletionFinishedType">
+    <dailyDataMap>
+      <entry key="2026-03-25">
+        <DailyData>
+          <option name="other" value="1" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-26">
+        <DailyData>
+          <option name="selected" value="1" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-28">
+        <DailyData>
+          <option name="explicitCancel" value="1" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-29">
+        <DailyData>
+          <option name="explicitCancel" value="2" />
+          <option name="invalidated" value="39" />
+          <option name="other" value="8" />
+          <option name="selected" value="35" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-31">
+        <DailyData>
+          <option name="explicitCancel" value="4" />
+          <option name="invalidated" value="11" />
+          <option name="other" value="2" />
+          <option name="selected" value="14" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-01">
+        <DailyData>
+          <option name="invalidated" value="8" />
+          <option name="other" value="2" />
+          <option name="selected" value="7" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-06">
+        <DailyData>
+          <option name="explicitCancel" value="1" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="PrefixLength">
+    <dailyDataMap>
+      <entry key="2026-03-26">
+        <DailyData>
+          <prefixLengths>
+            <entry key="5" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2026-03-29">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="15" />
+            <entry key="2" value="6" />
+            <entry key="3" value="2" />
+            <entry key="4" value="6" />
+            <entry key="6" value="1" />
+            <entry key="8" value="2" />
+            <entry key="9" value="2" />
+            <entry key="15" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2026-03-31">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="4" />
+            <entry key="2" value="2" />
+            <entry key="3" value="3" />
+            <entry key="4" value="3" />
+            <entry key="5" value="1" />
+            <entry key="17" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+      <entry key="2026-04-01">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="1" />
+            <entry key="3" value="3" />
+            <entry key="6" value="2" />
+            <entry key="15" value="1" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="TimeBetweenTyping">
+    <dailyDataMap>
+      <entry key="2026-03-26">
+        <DailyData>
+          <option name="count" value="8" />
+          <option name="totalTime" value="4814" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-27">
+        <DailyData>
+          <option name="count" value="1" />
+          <option name="totalTime" value="1634" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-28">
+        <DailyData>
+          <option name="count" value="39" />
+          <option name="totalTime" value="35704" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-29">
+        <DailyData>
+          <option name="count" value="2468" />
+          <option name="totalTime" value="2105719" />
+        </DailyData>
+      </entry>
+      <entry key="2026-03-31">
+        <DailyData>
+          <option name="count" value="523" />
+          <option name="totalTime" value="482662" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-01">
+        <DailyData>
+          <option name="count" value="547" />
+          <option name="totalTime" value="663821" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-06">
+        <DailyData>
+          <option name="count" value="501" />
+          <option name="totalTime" value="372927" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-07">
+        <DailyData>
+          <option name="count" value="27" />
+          <option name="totalTime" value="51441" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-15">
+        <DailyData>
+          <option name="count" value="2" />
+          <option name="totalTime" value="4709" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-21">
+        <DailyData>
+          <option name="count" value="20" />
+          <option name="totalTime" value="25361" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+</application>
