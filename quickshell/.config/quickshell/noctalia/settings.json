@@ -1,0 +1,10 @@
+{
+    "wallpaper": {
+        "directory": "/home/tony/walls",
+        "enabled": true,
+        "fillMode": "crop",
+        "randomEnabled": true,
+        "randomIntervalSec": 300,
+        "transitionDuration": 1500
+    }
+}
