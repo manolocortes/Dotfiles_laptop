@@ -64,7 +64,7 @@ output "DP-2"{
 // https://yalter.github.io/niri/Configuration:-Layout
 layout {
     // Set gaps around windows in logical pixels.
-    gaps 8
+    gaps 5
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -95,32 +95,32 @@ layout {
     // If you leave the brackets empty, the windows themselves will decide their initial width.
     // default-column-width {}
 
-    // By default focus ring and border are rendered as a solid background rectangle
-    // behind windows. That is, they will show up through semitransparent windows.
-    // This is because windows using client-side decorations can have an arbitrary shape.
+    // by default focus ring and border are rendered as a solid background rectangle
+    // behind windows. that is, they will show up through semitransparent windows.
+    // this is because windows using client-side decorations can have an arbitrary shape.
     //
-    // If you don't like that, you should uncomment `prefer-no-csd` below.
-    // Niri will draw focus ring and border *around* windows that agree to omit their
+    // if you don't like that, you should uncomment `prefer-no-csd` below.
+    // niri will draw focus ring and border *around* windows that agree to omit their
     // client-side decorations.
     //
-    // Alternatively, you can override it with a window rule called
+    // alternatively, you can override it with a window rule called
     // `draw-border-with-background`.
 
-    // You can change how the focus ring looks.
+    // you can change how the focus ring looks.
     focus-ring {
-        // Uncomment this line to disable the focus ring.
+        // uncomment this line to disable the focus ring.
         // off
 
-        // How many logical pixels the ring extends out from the windows.
+        // how many logical pixels the ring extends out from the windows.
         width 1.5
 
-        // Colors can be set in a variety of ways:
-        // - CSS named colors: "red"
-        // - RGB hex: "#rgb", "#rgba", "#rrggbb", "#rrggbbaa"
-        // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
+        // colors can be set in a variety of ways:
+        // - css named colors: "red"
+        // - rgb hex: "#rgb", "#rgba", "#rrggbb", "#rrggbbaa"
+        // - css-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
-        // Color of the ring on the active monitor.
-        active-color "#7aa2f7"
+        // color of the ring on the active monitor.
+        active-color "#b4befe"
 
         // Color of the ring on inactive monitors.
         //
@@ -264,6 +264,16 @@ animations {
 
 // Work around WezTerm's initial configure bug
 // by setting an empty default-column-width.
+workspace "A" {}
+workspace "B" {}
+workspace "C" {}
+
+window-rule {
+   match title="Google"
+   open-on-workspace "C"
+   open-maximized true
+}
+
 window-rule {
     // This regular expression is intentionally made as specific as possible,
     // since this is the default config, and we want no false positives.
